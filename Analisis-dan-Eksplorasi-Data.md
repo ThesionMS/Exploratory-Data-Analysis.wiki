@@ -2,6 +2,7 @@
 
 ## 1. Menjelaskan teknik dasar eksplorasi data  
 ![EDA](https://luminousmen.com/media/exploratory-data-analysis.jpg)
+
 ## 2. Menjelaskan peran eksplorasi data dalam penyajian dan analisis 
 ## 3. Menjelaskan langkah-langkah eksplorasi data 
 ## 4. Menyajikan grafil visual eksplorasi data 
