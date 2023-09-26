@@ -26,17 +26,17 @@ Berdasarkan buku "Think Stats: Exploratory Data Analysis," Eksplorasi Data (Expl
 
 ## 3. Langkah-langkah Eksplorasi Data 
 
-![[Pasted image 20230926102013.png]]
+![[Pasted image 20230926153923.png]]
 
 Berikut adalah langkah-langkah EDA :
 
 1. *Problem Definition*: Langkah pertama dalam EDA adalah mendefinisikan masalah yang akan diselesaikan. Hal ini meliputi tujuan, hasil yang diharapkan, peran dan tanggung jawab tim, situasi saat ini, jangka waktu, serta biaya dan manfaat yang terkait.
 
-2. *Data Preparation*: Langkah selanjutnya adalah mempersiapkan dan mengenal data yang akan digunakan. Hal ini meliputi mengumpulkan data, mengkategorikan data, membersihkan data dari kesalahan atau duplikasi, menghapus data yang tidak diperlukan, mentransformasi data jika diperlukan, dan mempartisi data menjadi subset yang relevan [1].
+2. *Data Preparation*: Langkah selanjutnya adalah mempersiapkan dan mengenal data yang akan digunakan. Hal ini meliputi mengumpulkan data, mengkategorikan data, membersihkan data dari kesalahan atau duplikasi, menghapus data yang tidak diperlukan, mentransformasi data jika diperlukan, dan mempartisi data menjadi subset yang relevan .
 
-3. *Data Analysis, Modelling, Evaluation*: Langkah ini melibatkan tiga tugas utama dalam analisis data. Pertama, merangkum data untuk memahami karakteristiknya. Kedua, mencari hubungan atau pola tersembunyi dalam data. Ketiga, membuat prediksi berdasarkan data yang ada. Metode yang digunakan dalam langkah ini antara lain tabel ringkasan, grafik, statistik deskriptif, statistik inferensial, statistik korelasi, pencarian data, pengelompokan data, dan pemodelan matematika [1].
+3. *Data Analysis, Modelling, Evaluation*: Langkah ini melibatkan tiga tugas utama dalam analisis data. Pertama, merangkum data untuk memahami karakteristiknya. Kedua, mencari hubungan atau pola tersembunyi dalam data. Ketiga, membuat prediksi berdasarkan data yang ada. Metode yang digunakan dalam langkah ini antara lain tabel ringkasan, grafik, statistik deskriptif, statistik inferensial, statistik korelasi, pencarian data, pengelompokan data, dan pemodelan matematika.
 
-4. *Deployment*: Langkah terakhir adalah merencanakan dan melaksanakan implementasi berdasarkan definisi masalah yang telah ditetapkan. Setelah implementasi, langkah ini juga melibatkan pengukuran dan pemantauan kinerja hasil yang telah dicapai serta melakukan evaluasi terhadap proyek yang telah dilakukan [1].
+4. *Deployment*: Langkah terakhir adalah merencanakan dan melaksanakan implementasi berdasarkan definisi masalah yang telah ditetapkan. Setelah implementasi, langkah ini juga melibatkan pengukuran dan pemantauan kinerja hasil yang telah dicapai serta melakukan evaluasi terhadap proyek yang telah dilakukan.
 
 Berikut adalah langkah-langkah EDA menggunakan pandas:
 
@@ -85,57 +85,57 @@ Berikut adalah langkah-langkah EDA menggunakan pandas:
    Langkah terakhir dalam EDA adalah melakukan visualisasi data untuk memahami pola dan hubungan antar variabel. Pandas memiliki integrasi dengan paket visualisasi seperti Matplotlib dan Seaborn. Berikut adalah contoh kode untuk membuat beberapa jenis plot:
 
 ![Vis1](https://image1.slideserve.com/2665253/box-plots-and-histograms-l.jpg)
+
    a. Univariate Visualization:
       Untuk memvisualisasikan distribusi variabel tunggal, kita dapat menggunakan histogram, box plot, atau bar plot. Berikut adalah contoh kode:
 
-      ```python
-      import matplotlib.pyplot as plt
-      import seaborn as sns
+```python
+import matplotlib.pyplot as plt
+import seaborn as sns
 
-      # Histogram
-      plt.hist(data['variabel'], bins=10)
-      plt.xlabel('Variabel')
-      plt.ylabel('Frekuensi')
-      plt.title('Histogram Variabel')
-      plt.show()
+# Histogram
+plt.hist(data['variabel'], bins=10)
+plt.xlabel('Variabel')
+plt.ylabel('Frekuensi')
+plt.title('Histogram Variabel')
+plt.show()
 
-      # Box plot
-      sns.boxplot(data['variabel'])
-      plt.xlabel('Variabel')
-      plt.title('Box Plot Variabel')
-      plt.show()
+# Box plot
+sns.boxplot(data['variabel'])
+plt.xlabel('Variabel')
+plt.title('Box Plot Variabel')
+plt.show()
 
-      # Bar plot
-      sns.countplot(data['variabel'])
-      plt.xlabel('Variabel')
-      plt.ylabel('Frekuensi')
-      plt.title('Bar Plot Variabel')
-      plt.show()
-      ```
+# Bar plot
+sns.countplot(data['variabel'])
+plt.xlabel('Variabel')
+plt.ylabel('Frekuensi')
+plt.title('Bar Plot Variabel')
+plt.show()
+```
 
-![[Pasted image 20230926104836.png]]
 
    b. Multivariate Visualization:
       Untuk memvisualisasikan hubungan antara dua atau lebih variabel, kita dapat menggunakan scatter plot, heatmap, atau pair plot. Berikut adalah contoh kode:
 
-      ```python
-      # Scatter plot
-      plt.scatter(data['variabel1'], data['variabel2'])
-      plt.xlabel('Variabel 1')
-      plt.ylabel('Variabel 2')
-      plt.title('Scatter Plot Variabel 1 dan Variabel 2')
-      plt.show()
+```python
+# Scatter plot
+plt.scatter(data['variabel1'], data['variabel2'])
+plt.xlabel('Variabel 1')
+plt.ylabel('Variabel 2')
+plt.title('Scatter Plot Variabel 1 dan Variabel 2')
+plt.show()
 
-      # Heatmap
-      correlation_matrix = data.corr()
-      sns.heatmap(correlation_matrix, annot=True)
-      plt.title('Heatmap Korelasi Variabel')
-      plt.show()
+# Heatmap
+correlation_matrix = data.corr()
+sns.heatmap(correlation_matrix, annot=True)
+plt.title('Heatmap Korelasi Variabel')
+plt.show()
 
-      # Pair plot
-      sns.pairplot(data)
-      plt.show()
-      ```
+# Pair plot
+sns.pairplot(data)
+plt.show()
+```
 
 
 
