@@ -234,7 +234,7 @@ Dalam contoh di atas, `data` adalah daftar nilai yang akan digunakan untuk membu
 
 Contoh Histogram :
 ![hist](https://blogger.googleusercontent.com/img/a/AVvXsEhb70aLu8nEdLjV4hgAyIRoA-iPPWOPfYqxz9RI0RPR5W_VKq2BtYOZRCVpMR9OspQQ-jmL-9zyEo9IC2dvOh0KAX0Huzm2QKC_wavuzLJV1dL0p-MtJ1yKsRy_qtZRiKu0yN8juRRYwEL-Zkk25M48LUUoIz-ZRhK13woRQxLx6A3K_HpORBd5T7D0Jn4=w486-h315)
-## 9. Paket dalam software yang mampu digunakan dalam proses visualisasi data
+## 5. Paket dalam software yang mampu digunakan dalam proses visualisasi data
 
 Dalam proses visualisasi data, terdapat beberapa paket dalam software yang dapat digunakan, antara lain:
 
