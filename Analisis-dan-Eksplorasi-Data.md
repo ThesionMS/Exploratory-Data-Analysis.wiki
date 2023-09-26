@@ -26,7 +26,7 @@ Berdasarkan buku "Think Stats: Exploratory Data Analysis," Eksplorasi Data (Expl
 
 ## 3. Langkah-langkah Eksplorasi Data 
 
-![stepsEDA](https://drive.google.com/file/d/1ZgFP6To2Bftr_OPqyg04p8VBPJsmrPHr/view?usp=drive_link)
+![StepsEDA](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnWa6vlpWhXMMm5I2OQRDY-9hewYBbtCo1CPoyqICWYmdUbgvNJ1loVK4HuY5XOb7YB4QzYP6lRC8cXjMrWi0FHd2Q4UW31dSEHT6cX7Nx7PXDAQzsCukcOKyxXQztEWoay2ds-9p5o8cW9MlTBIKpWhPy4cqoDjNtORSDt3sgGPt09pisvjGQot3NLAk/w656-h50/WhatsApp%20Image%202023-09-26%20at%2016.32.20.jpeg)
 
 Berikut adalah langkah-langkah EDA :
 
@@ -114,6 +114,7 @@ plt.title('Bar Plot Variabel')
 plt.show()
 ```
 
+![Scatter Plot](https://cqeacademy.com/wp-content/uploads/2018/06/Scatter-Plots-and-Correlation-Examples.png)
 
    b. Multivariate Visualization:
       Untuk memvisualisasikan hubungan antara dua atau lebih variabel, kita dapat menggunakan scatter plot, heatmap, atau pair plot. Berikut adalah contoh kode:
@@ -159,10 +160,9 @@ plt.title('Pie Chart Kategori')
 plt.show()
 ```
 
-![[Pasted image 20230926105647.png]]
+![pie](https://blogger.googleusercontent.com/img/a/AVvXsEi71dJweT7jcumMlGuoRexWojLdtwT_zud3Ly4laiKnwyZcgqf_7X31GpAJMf8k2-SOapPEUKxTSVMEkXwmv_FM_mlJ_CmoUomLTJIIAWxfVjAFA7QaOC4q4KiQaNDxZny8gcQCx6JWxA4q4jqx_iiLOjc55VvV4yyNe5WS5Xbbfs6chtZ4BXzm6AG-SS4=w467-h438)
 
 Dalam contoh di atas, `labels` adalah daftar label untuk setiap kategori, dan `sizes` adalah daftar proporsi atau persentase dari setiap kategori. Fungsi `plt.pie()` digunakan untuk membuat pie chart dengan menggunakan data tersebut. Parameter `labels` digunakan untuk menampilkan label pada setiap bagian pie chart, sedangkan parameter `autopct` digunakan untuk menampilkan persentase pada setiap bagian pie chart.
-
 
 ### 4.2 Bar Chart 
 
@@ -184,11 +184,10 @@ plt.ylabel('Jumlah')
 plt.title('Bar Chart Kategori')
 plt.show()
 ```
-![[Pasted image 20230926105800.png]]
+
+![Bar](https://blogger.googleusercontent.com/img/a/AVvXsEg6jxJJ6ICMs0rMpG0t3A71eYItE65mg4pHfcezSMl8QtSHdEFgoMwV1Td7ROpKqb2B1mmmHtCnkX-eAeJnogbRtZRnSNsP8OAKMFXHhRvf4rMzEJvl_mE3fKP_i4K7A3nILq2azeZngKdWvyP9g4kiCtXLrhvVeuCUo8RCiS5ZC6cukLf9OUwBC5i56PA=w499-h393)
 
 Dalam contoh di atas, `categories` adalah daftar kategori yang akan ditampilkan di sumbu x, dan `values` adalah daftar jumlah atau frekuensi dari setiap kategori yang akan ditampilkan di sumbu y. Fungsi `plt.bar()` digunakan untuk membuat bar chart dengan menggunakan data tersebut. Parameter `xlabel` dan `ylabel` digunakan untuk memberikan label pada sumbu x dan y, sedangkan parameter `title` digunakan untuk memberikan judul pada bar chart.
-
-
 ### 4.3 Boxplot 
 Metrik pada boxplot adalah rangkaian statistik yang digunakan untuk menggambarkan distribusi data. Boxplot memberikan informasi tentang median, kuartil, rentang interkuartil, serta adanya outlier dalam data.
 
@@ -209,9 +208,9 @@ plt.show()
 ```
 ![[Pasted image 20230926105913.png]]
 
+![boxplot](https://blogger.googleusercontent.com/img/a/AVvXsEiAmKgQbxbiufCp1H9k1oKbWaO_z5ngk5UnauhM46p_AxN2rV0HCXRpys7A13KgKbdhmVzpwwD-zHzh6OEzMfpYSEyBx6o7-kbQ-ZnB12-qtfKbC34KaeKauKT-ucQrt8kpYWAAc5cPvCvLD8OSn9pbAMeHqG1qOxsidIo_npKgQfTzMFppJK5e_m5bByQ=w481-h391)
+
 Dalam contoh di atas, `data` adalah daftar nilai yang akan digunakan untuk membuat boxplot. Fungsi `plt.boxplot()` digunakan untuk membuat boxplot dengan menggunakan data tersebut. Parameter `xlabel` dan `ylabel` digunakan untuk memberikan label pada sumbu x dan y, sedangkan parameter `title` digunakan untuk memberikan judul pada boxplot.
-
-
 ### 4.4 Histogram 
 Metrik pada histogram adalah frekuensi atau jumlah kemunculan suatu nilai dalam dataset. Histogram digunakan untuk memvisualisasikan distribusi data dan memberikan informasi tentang frekuensi relatif dari setiap nilai.
 
@@ -234,8 +233,7 @@ plt.show()
 Dalam contoh di atas, `data` adalah daftar nilai yang akan digunakan untuk membuat histogram. Fungsi `plt.hist()` digunakan untuk membuat histogram dengan menggunakan data tersebut. Parameter `bins` digunakan untuk menentukan jumlah interval atau kelas dalam histogram. Parameter `xlabel` dan `ylabel` digunakan untuk memberikan label pada sumbu x dan y, sedangkan parameter `title` digunakan untuk memberikan judul pada histogram.
 
 Contoh Histogram :
-![[Pasted image 20230926110101.png]]
-
+![hist](https://blogger.googleusercontent.com/img/a/AVvXsEhb70aLu8nEdLjV4hgAyIRoA-iPPWOPfYqxz9RI0RPR5W_VKq2BtYOZRCVpMR9OspQQ-jmL-9zyEo9IC2dvOh0KAX0Huzm2QKC_wavuzLJV1dL0p-MtJ1yKsRy_qtZRiKu0yN8juRRYwEL-Zkk25M48LUUoIz-ZRhK13woRQxLx6A3K_HpORBd5T7D0Jn4=w486-h315)
 ## 9. Paket dalam software yang mampu digunakan dalam proses visualisasi data
 
 Dalam proses visualisasi data, terdapat beberapa paket dalam software yang dapat digunakan, antara lain:
