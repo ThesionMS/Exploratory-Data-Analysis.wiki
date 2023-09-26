@@ -26,7 +26,7 @@ Berdasarkan buku "Think Stats: Exploratory Data Analysis," Eksplorasi Data (Expl
 
 ## 3. Langkah-langkah Eksplorasi Data 
 
-![[Pasted image 20230926153923.png]]
+![stepsEDA](https://drive.google.com/file/d/1ZgFP6To2Bftr_OPqyg04p8VBPJsmrPHr/view?usp=drive_link)
 
 Berikut adalah langkah-langkah EDA :
 
