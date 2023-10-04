@@ -30,6 +30,8 @@ data = pd.read_csv('data.csv')
 summary = data.describe()
 print(summary)
 ```
+![desc](https://i.stack.imgur.com/DUecE.png)
+
 
 ## 2. Dasar-dasar Pemusatan Data
 Metode pemusatan data adalah teknik statistik yang digunakan untuk menemukan nilai pusat atau "lokasi tengah" dari suatu kumpulan data. Ini membantu kita dalam memahami distribusi data dan memberikan informasi tentang di mana sebagian besar data terkonsentrasi, dalam kata lain mengidentifikasi nilai yang mewakili sebagian besar data. Beberapa metode pemusatan data yang umum digunakan adalah rata-rata (mean), median, dan modus. 
