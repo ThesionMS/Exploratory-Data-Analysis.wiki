@@ -18,9 +18,7 @@ Sebagaimana yang dikutip dari buku "Hands-On Exploratory Data Analysis with Pyth
 
 5. **Pengambilan Keputusan Awal:** Hasil statistika deskriptif dapat digunakan untuk mengambil keputusan awal. Misalnya, jika rata-rata suatu parameter di bawah batas tertentu, ini dapat menjadi sinyal bahwa tindakan perbaikan diperlukan.
 
-6. **Formulasi Hipotesis:** Statistika deskriptif dapat membantu dalam merumuskan hipotesis awal. Melihat statistik seperti skewness atau kurtosis dapat memberikan petunjuk tentang distribusi data, yang dapat membantu dalam merancang eksperimen atau analisis lebih lanjut.
-
-7. **Penyelidikan Lanjutan:** Statistika deskriptif sering digunakan sebagai dasar untuk analisis lebih lanjut. Data yang telah diringkas dengan baik melalui statistika deskriptif dapat digunakan dalam berbagai teknik analisis statistik seperti regresi, pengujian hipotesis, dan analisis multivariat.
+6. **Penyelidikan Lanjutan:** Statistika deskriptif sering digunakan sebagai dasar untuk analisis lebih lanjut. Data yang telah diringkas dengan baik melalui statistika deskriptif dapat digunakan dalam berbagai teknik analisis statistik seperti regresi, pengujian hipotesis, dan analisis multivariat.
 
 EDA adalah proses analisis data untuk merangkum karakteristik utama dan mengidentifikasi pola, tren, dan hubungan. Statistik deskriptif membantu kita mencapai tujuan ini dengan memberikan ringkasan singkat tentang data, termasuk ukuran pemusatan data (seperti mean, median, dan modus) dan ukuran keragaman (seperti deviasi standar dan rentang).
 
