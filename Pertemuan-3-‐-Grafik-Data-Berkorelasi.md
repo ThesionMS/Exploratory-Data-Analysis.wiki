@@ -161,7 +161,7 @@ Output:
 Dalam Scatter Chart ini, sumbu-x menunjukkan jumlah iklan yang dihabiskan, sedangkan sumbu-y menunjukkan peningkatan penjualan produk. Titik-titik yang terbentuk dapat memberikan gambaran jelas tentang korelasi antara belanja iklan dan peningkatan penjualan.
 
 Jadi, Menggunakan metrik yang tepat dan memanfaatkan alat visual seperti Scatter Chart adalah strategi yang bijak dalam mengoptimalkan kinerja bisnis atau proyek. Dengan memahami metrik yang relevan dan memanfaatkan Scatter Chart dengan baik, Anda dapat mengambil keputusan yang lebih baik dan memimpin dalam persaingan online.
-## **5. Menjelaskan metrik dan menampilkan visual scatter plot matrix**
+## **5. Scatter plot matrix**
 
 **Scatter plot matrix** adalah representasi visual dari korelasi antar variabel dalam dataset. Ini membantu kita mengidentifikasi pola dan hubungan yang mungkin tersembunyi di tengah data yang kompleks. Dengan memahami korelasi ini, kita dapat mengambil keputusan yang lebih baik dalam bisnis, ilmu pengetahuan, atau bidang lain yang memerlukan analisis data yang mendalam.
 ### Bagaimana Membaca Scatter Plot Matrix?
@@ -201,7 +201,7 @@ Output:
 
 Interpretasi:
 Scatter plot matrix memungkinkan untuk melihat hubungan antara beberapa variabel sekaligus dalam satu tampilan. Dalam contoh ini, matriks menunjukkan bahwa jumlah jam belajar dan nilai ujian memiliki kecenderungan positif, di mana semakin banyak jam belajar, nilai ujian cenderung lebih tinggi. Namun, tidak ada hubungan yang jelas antara jumlah iklan yang dihabiskan dan variabel lainnya. Scatter plot matrix membantu mengidentifikasi pola korelasi antarvariabel dalam analisis data yang lebih kompleks.
-## **6. Menjelaskan metrik dan menampilkan visual bubble chart**
+## **6. Bubble chart**
 
 **Bubble chart** adalah alat visual yang kuat untuk memvisualisasikan dan menganalisis data yang kompleks. Dengan memahami prinsip-prinsip dan langkah-langkah pembuatan **bubble chart** yang efektif, Anda dapat menyajikan informasi secara komprehensif dan memudahkan pengambilan keputusan.
 
