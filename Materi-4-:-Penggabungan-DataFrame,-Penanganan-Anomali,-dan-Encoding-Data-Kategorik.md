@@ -132,17 +132,13 @@ melted_df = pd.melt(df, id_vars=['A', 'B'], value_vars=['D'])
 
 Harap dicatat bahwa fungsi `pivot_table()` digunakan dari library pandas untuk membuat pivot table. Argumen `values` digunakan untuk menentukan kolom yang akan dihitung, `index` digunakan untuk menentukan kolom yang akan menjadi indeks, dan `columns` digunakan untuk menentukan kolom yang akan menjadi kolom pivot table. Fungsi `melt()` digunakan untuk unpivoting atau melebur pivot table.
 ## 1.6 Reshaping DataFrame dengan Hierarchical Indexing (Stack dan Unstack)
-**1.Hierarchical Indexing**  
-Hierarchical indexing adalah sebuah teknik yang digunakan untuk mengatur data pada DataFrame secara berlapis. Hal ini memungkinkan suatu Series atau DataFrame memiliki lebih dari satu level index pada salah satu atau lebih axis-nya. Dengan menggunakan teknik ini kita dapat membuat sebuah Series atau DataFrame yang lebih kompleks dengan level index tambahan, yang mengijinkan kita untuk menavigasi data kita secara lebih mudah. 
+Reshaping DataFrame dengan Hierarchical Indexing melibatkan penggunaan metode `stack()` dan `unstack()` dalam pandas. Metode ini memungkinkan kita untuk mengubah struktur DataFrame kita.
 
-**2.Stacking pada Hierarchical indexing**  
-Stack adalah metode yang biasa digunakan untuk merapikan data dari Hierarchical indexing menjadi lebih muda dan mudah dibaca. Dengan Stack, data yang berada di kolom akan dipindahkan ke baris, hasilnya akan menjadi seperti tabel yang sudah digabungkan. Data yang semula berada di posisi kolom akan menjadi posisi baris, hal ini akan membuat dataframe baru. Stacking dapat menghasilkan dataframe baru yang berdimensi lebih kecil dari dataframe aslinya. 
+Metode `stack()` "menumpuk" kolom DataFrame menjadi baris, menghasilkan Series dengan MultiIndex. Indeks baru terbentuk dari indeks asli DataFrame ditambah dengan label kolom asli.
 
-**3.Unstacking pada Hierarchical indexing**  
-Sebaliknya dengan stack adalah unstack. Unstack adalah kebalikan dari stack, dimana data yang awalnya berada di baris akan dipindahkan ke kolom, sehingga hasilnya akan menjadi seperti dataframe yang sudah di transpose. Unstack menghasilkan dataframe baru dengan dimensi lebih besar dari dataframe sebelumnya. Dengan menggunakan unstack, kita dapat melakukan manipulasi data dengan lebih mudah dengan perintah newdf.unstack(). 
+Metode `unstack()` adalah kebalikan dari `stack()`. Metode ini "membongkar" indeks menjadi kolom, menghasilkan DataFrame baru. Anda dapat memilih level indeks mana yang ingin Anda "unstack".
 
-**4.Stacking dan Unstacking dalam Penggunaan Data**  
-Penggunaan fitur stack dan unstack dalam DataFrame sangat berguna dalam mengolah data yang berbentuk kompleks seperti dataera yang berisi dua level multiindex, sehingga memungkinkan kita untuk melakukan data manipulation dengan lebih efektif dan efisien.
+
 
 ![Stack dan Unstack](http://nikgrozev.com/images/blog/Reshaping%20in%20Pandas%20-%20Pivot%20Pivot-Table%20Stack%20and%20Unstack%20explained%20with%20Pictures/stack-unstack1.png)
 
