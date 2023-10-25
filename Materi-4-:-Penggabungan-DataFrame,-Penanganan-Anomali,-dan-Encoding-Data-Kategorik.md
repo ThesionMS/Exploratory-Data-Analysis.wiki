@@ -356,28 +356,7 @@ print(df_no_missing_values_first_column)
 
 Dalam contoh di atas, kita menggunakan `loc` dan `iloc` untuk memilih baris yang tidak memiliki nilai yang hilang di kolom tertentu.
 ### 3.6 Menghapus Data Hilang dengan `thresh`
-Metode `dropna()` dalam pandas juga memiliki parameter `thresh` yang digunakan untuk menentukan batas minimum jumlah nilai non-NA yang harus ada agar baris atau kolom tidak dihapus.
-
-Berikut adalah contoh penggunaan `thresh`:
-
-```python
-import pandas as pd
-import numpy as np
-
-# Membuat DataFrame
-df = pd.DataFrame({
-    'A': [1, 2, np.nan, 4, 5],
-    'B': [5, 15, np.nan, 20, 25],
-    'C': ['a', 'b', np.nan, 'd', 'e']
-})
-
-# Menghapus baris dengan kurang dari 3 nilai non-NA
-df_thresh = df.dropna(thresh=3)
-
-print(df_thresh)
-```
-
-Dalam contoh di atas, baris ketiga dihapus karena hanya memiliki 2 nilai non-NA, yang kurang dari batas yang ditentukan (3).
+Meto
 # 4. Pengisian Data yang Hilang (Missing Value)
 ## 4.1 Mengisi Data yang Hilang dengan Nilai Rata-Rata, Median dan Modus
 Metode `fillna()` dalam pandas digunakan untuk mengisi data yang hilang atau missing values dalam DataFrame atau Series. Anda dapat mengisi missing values dengan nilai rata-rata (mean), median, atau mode dari kolom tersebut.
