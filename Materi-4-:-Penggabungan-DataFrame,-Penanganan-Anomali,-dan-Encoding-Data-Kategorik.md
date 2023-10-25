@@ -355,8 +355,7 @@ print(df_no_missing_values_first_column)
 ```
 
 Dalam contoh di atas, kita menggunakan `loc` dan `iloc` untuk memilih baris yang tidak memiliki nilai yang hilang di kolom tertentu.
-### 3.6 Menghapus Data Hilang dengan `thresh`
-Meto
+
 # 4. Pengisian Data yang Hilang (Missing Value)
 ## 4.1 Mengisi Data yang Hilang dengan Nilai Rata-Rata, Median dan Modus
 Metode `fillna()` dalam pandas digunakan untuk mengisi data yang hilang atau missing values dalam DataFrame atau Series. Anda dapat mengisi missing values dengan nilai rata-rata (mean), median, atau mode dari kolom tersebut.
