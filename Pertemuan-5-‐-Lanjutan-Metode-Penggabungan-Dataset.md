@@ -1,5 +1,3 @@
-# **Lanjutan Metode Penggabungan Dataset**
-
 # **Introduction**
 
 Penggabungan dataset adalah proses penyatuan dua atau lebih dataset menjadi satu dataset. Proses ini sering dilakukan untuk menggabungkan data dari sumber yang berbeda, seperti data dari survei, data transaksi, atau data dari sensor. Penggabungan dataset dapat dilakukan dengan berbagai metode, tergantung pada jenis data yang akan digabungkan.
