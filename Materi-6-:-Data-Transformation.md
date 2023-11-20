@@ -1,5 +1,6 @@
 
 Data transformation, atau transformasi data, merujuk pada proses mengubah data dari satu bentuk atau format ke bentuk atau format lainnya. Tujuannya adalah untuk mempersiapkan data agar sesuai dengan kebutuhan analisis lebih lanjut atau untuk membuat data lebih mudah dipahami dan diinterpretasikan. Transformasi data dapat melibatkan berbagai teknik, termasuk normalisasi, standarisasi, penggabungan variabel, dan lainnya.
+
 ![Materi 6 Data Transformation](https://tse2.mm.bing.net/th?id=OIP.q4MhxnRa3akkB2UvpkgRqAHaD0&pid=Api&P=0&h=220)
 
 Beberapa tujuan umum dari transformasi data melibatkan:
