@@ -15,7 +15,7 @@ Langkah pertama dalam menerapkan tidy form adalah mengidentifikasi variabel-vari
 
 **2. Gunakan Fungsi Reshape Data**
 
-Untuk mengubah data menjadi bentuk tidy form, Anda dapat menggunakan berbagai fungsi reshape data yang tersedia dalam berbagai platform analisis data seperti R atau Python. Misalnya, menggunakan fungsi `gather` pada R atau `melt` pada Python.
+Untuk mengubah data menjadi bentuk tidy form, Anda dapat menggunakan berbagai fungsi reshape data yang tersedia dalam berbagai platform analisis data seperti R atau Python. Misalnya, menggunakan fungsi `melt` pada Python.
 
 **3. Validasi dan Bersihkan Data**
 
