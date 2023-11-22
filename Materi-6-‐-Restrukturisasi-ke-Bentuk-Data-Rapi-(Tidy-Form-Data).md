@@ -52,9 +52,10 @@ Dalam konteks analisis data, efisiensi adalah segalanya. Struktur tidy data mema
 
 Eksplorasi data adalah langkah awal menuju wawasan yang berharga. Dengan struktur tidy data, Anda dapat menjelajahi dataset dengan lebih mendalam. Visualisasi data menjadi lebih jelas, memungkinkan identifikasi pola dan tren dengan lebih baik.
 
-## **Contoh Studi Kasus: Analisis Keberhasilan Kampanye Pemasaran**
+## **Contoh Kasus 1 : Analisis Keberhasilan Kampanye Pemasaran**
 
 Mari kita terapkan konsep struktur tidy data pada sebuah studi kasus. Bayangkan kita memiliki dataset kampanye pemasaran dengan informasi tersebar. Sebelum struktur tidy data:
+### Sebelum Tidy Form
 
 | Tanggal       | Platform | Klik | Tampilan |
 |---------------|----------|-----|----------|
@@ -63,22 +64,29 @@ Mari kita terapkan konsep struktur tidy data pada sebuah studi kasus. Bayangkan 
 | 2023-01-02    | Facebook | 130 | 950      |
 | 2023-01-02    | Twitter  | 110 | 820      |
 
-Setelah struktur tidy data:
+```python
+import pandas as pd
 
-| Tanggal       | Platform | Metrik   | Nilai |
-|---------------|----------|----------|-------|
-| 2023-01-01    | Facebook | Klik     | 150   |
-| 2023-01-01    | Facebook | Tampilan | 1000  |
-| 2023-01-01    | Twitter  | Klik     | 120   |
-| 2023-01-01    | Twitter  | Tampilan | 800   |
-| 2023-01-02    | Facebook | Klik     | 130   |
-| 2023-01-02    | Facebook | Tampilan | 950   |
-| 2023-01-02    | Twitter  | Klik     | 110   |
-| 2023-01-02    | Twitter  | Tampilan | 820   |
+# Data awal
+data = {'Tanggal': ['2023-01-01', '2023-01-01', '2023-01-02', '2023-01-02'],
+        'Platform': ['Facebook', 'Twitter', 'Facebook', 'Twitter'],
+        'Klik': [150, 120, 130, 110],
+        'Tampilan': [1000, 800, 950, 820]}
+
+df = pd.DataFrame(data)
+
+# Melt DataFrame untuk mengubah menjadi format tidy
+tidy_df = pd.melt(df, id_vars=['Tanggal', 'Platform'], var_name='Metrik', value_name='Nilai')
+
+# Menampilkan hasil
+print(df)
+print(" ")
+print(tidy_df)
+```
 
 Dengan struktur tidy data, analisis kampanye pemasaran menjadi lebih terorganisir dan efisien.
 
-## Contoh Kasus: Analisis Penjualan Tahunan
+## Contoh Kasus 2 : Analisis Penjualan Tahunan
 
 Mari kita terapkan konsep tidy form pada contoh kasus analisis penjualan tahunan. Data awal mungkin memiliki struktur yang kurang terorganisir, dengan informasi penjualan tersebar di berbagai kolom. Dengan menerapkan tidy form, kita dapat menyusun data menjadi format yang lebih mudah dipahami dan diolah.
 ### Sebelum Tidy Form
@@ -89,19 +97,29 @@ Mari kita terapkan konsep tidy form pada contoh kasus analisis penjualan tahunan
 | 2021  | 120        | 160        | 210        |
 | 2022  | 130        | 170        | 220        |
 
-### Setelah Tidy Form
+```python
+import pandas as pd
 
-| Tahun | Kategori  | Penjualan |
-|-------|-----------|-----------|
-| 2020  | A         | 100       |
-| 2020  | B         | 150       |
-| 2020  | C         | 200       |
-| 2021  | A         | 120       |
-| 2021  | B         | 160       |
-| 2021  | C         | 210       |
-| 2022  | A         | 130       |
-| 2022  | B         | 170       |
-| 2022  | C         | 220       |
+# Data awal (Sebelum Tidy Form)
+data_sebelum = {'Tahun': [2020, 2021, 2022],
+                'Kategori A': [100, 120, 130],
+                'Kategori B': [150, 160, 170],
+                'Kategori C': [200, 210, 220]}
+
+df_sebelum = pd.DataFrame(data_sebelum)
+
+# Menampilkan DataFrame sebelum di-melt
+print("DataFrame Sebelum di-melt:")
+print(df_sebelum)
+print("\n")
+
+# Melt DataFrame untuk mengubah menjadi format tidy
+tidy_df_sebelum = pd.melt(df_sebelum, id_vars=['Tahun'], var_name='Kategori', value_name='Penjualan')
+
+# Menampilkan hasil setelah di-melt
+print("DataFrame Setelah di-melt:")
+print(tidy_df_sebelum)
+```
 
 Dengan menerapkan tidy form, data penjualan tahunan menjadi lebih terstruktur dan memudahkan untuk dilibatkan dalam analisis lebih lanjut.
 
@@ -148,18 +166,38 @@ Sebelum standarisasi:
 | 2023-01-02    | A          | 60               | 6000000          |
 | 2023-01-02    | B          | 40               | 4000000          |
 
-Setelah standarisasi menggunakan z-score:
+```python
+import pandas as pd
+from sklearn.preprocessing import StandardScaler
 
-| Tanggal       | Produk     | Metrik           | Nilai Standar    |
-|---------------|------------|------------------|------------------|
-| 2023-01-01    | A          | Penjualan (unit) | 0.707            |
-| 2023-01-01    | A          | Pendapatan (IDR) | 0.707            |
-| 2023-01-01    | B          | Penjualan (unit) | -0.707           |
-| 2023-01-01    | B          | Pendapatan (IDR) | -0.707           |
-| 2023-01-02    | A          | Penjualan (unit) | 0.707            |
-| 2023-01-02    | A          | Pendapatan (IDR) | 0.707            |
-| 2023-01-02    | B          | Penjualan (unit) | -0.707           |
-| 2023-01-02    | B          | Pendapatan (IDR) | -0.707           |
+# Data awal
+data = {'Tanggal': ['2023-01-01', '2023-01-01', '2023-01-02', '2023-01-02'],
+        'Produk': ['A', 'B', 'A', 'B'],
+        'Penjualan (unit)': [50, 30, 60, 40],
+        'Pendapatan (IDR)': [5000000, 3000000, 6000000, 4000000]}
+
+df = pd.DataFrame(data)
+
+# Menampilkan DataFrame sebelum standarisasi
+print("DataFrame Sebelum Standarisasi:")
+print(df)
+print("\n")
+
+# Memisahkan kolom metrik dan nilai untuk standarisasi
+metrik_cols = ['Penjualan (unit)', 'Pendapatan (IDR)']
+nilai_cols = ['Penjualan (unit)', 'Pendapatan (IDR)']
+
+# Standarisasi menggunakan z-score
+scaler = StandardScaler()
+df[metrik_cols] = scaler.fit_transform(df[metrik_cols])
+
+# Melt DataFrame untuk mengubah menjadi format tidy
+tidy_df_standar = pd.melt(df, id_vars=['Tanggal', 'Produk'], var_name='Metrik', value_name='Nilai Standar')
+
+# Menampilkan hasil setelah standarisasi
+print("DataFrame Setelah Standarisasi:")
+print(tidy_df_standar)
+```
 
 Dengan standarisasi, perbandingan antar produk menjadi lebih konsisten dan relevan.
 ### **Kesimpulan**
