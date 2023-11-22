@@ -20,47 +20,20 @@ Untuk mengubah data menjadi bentuk tidy form, Anda dapat menggunakan berbagai fu
 **3. Validasi dan Bersihkan Data**
 
 Setelah restrukturisasi, penting untuk melakukan validasi data untuk memastikan tidak ada informasi yang hilang atau terdistorsi. Bersihkan data dari nilai yang tidak valid atau outlier yang dapat mempengaruhi hasil analisis.
-## Contoh Kasus: Analisis Penjualan Tahunan
-
-Mari kita terapkan konsep tidy form pada contoh kasus analisis penjualan tahunan. Data awal mungkin memiliki struktur yang kurang terorganisir, dengan informasi penjualan tersebar di berbagai kolom. Dengan menerapkan tidy form, kita dapat menyusun data menjadi format yang lebih mudah dipahami dan diolah.
-### Sebelum Tidy Form
-
-| Tahun | Kategori A | Kategori B | Kategori C |
-|-------|------------|------------|------------|
-| 2020  | 100        | 150        | 200        |
-| 2021  | 120        | 160        | 210        |
-| 2022  | 130        | 170        | 220        |
-
-### Setelah Tidy Form
-
-| Tahun | Kategori  | Penjualan |
-|-------|-----------|-----------|
-| 2020  | A         | 100       |
-| 2020  | B         | 150       |
-| 2020  | C         | 200       |
-| 2021  | A         | 120       |
-| 2021  | B         | 160       |
-| 2021  | C         | 210       |
-| 2022  | A         | 130       |
-| 2022  | B         | 170       |
-| 2022  | C         | 220       |
-
-Dengan menerapkan tidy form, data penjualan tahunan menjadi lebih terstruktur dan memudahkan untuk dilibatkan dalam analisis lebih lanjut.
-
 # 1 . Konsep Data Rapi (Tidy Data), Non-Tidy Data, dan Messy Data 
 
 Dalam era di mana data menjadi tonggak utama pengambilan keputusan, penting bagi kita untuk memahami konsep data dengan baik. Salah satu konsep kunci yang perlu ditekankan adalah **tidy data**, **non-tidy data**, dan **messy data**. 
-## Tidy Data: Fondasi Utama untuk Analisis Data yang Efisien
+## Tidy Data : Fondasi Utama untuk Analisis Data yang Efisien
 
 **Tidy data** adalah fondasi utama untuk memastikan kelancaran analisis data. Data yang rapi memiliki struktur yang jelas dan dapat dibaca dengan mudah. Ini melibatkan pengaturan data ke dalam tabel yang terstruktur, di mana setiap kolom mewakili variabel, setiap baris mewakili observasi, dan setiap sel berisi nilai yang sesuai.
 
 Pentingnya tidy data tidak dapat diabaikan ketika kita berbicara tentang kemudahan analisis. Dengan data yang rapi, kita dapat dengan cepat menerapkan fungsi statistik dan visualisasi data tanpa harus menghadapi hambatan struktural.
 
-## Non-Tidy Data: Tantangan dalam Menyusun Informasi
+## Non-Tidy Data
 
 Sebaliknya, **non-tidy data** menantang struktur data yang rapi. Dalam konteks ini, data mungkin tersebar di berbagai tabel atau kolom, menyulitkan pengambilan keputusan yang efektif. Menyusun kembali data non-tidy menjadi tidy data adalah langkah kunci untuk memanfaatkan potensi maksimal dari setiap dataset.
 
-## Messy Data: Tantangan Ekstrim yang Membutuhkan Keahlian
+## Messy Data
 
 Ketika kita berbicara tentang **messy data**, kita berada pada tingkat tantangan yang lebih tinggi. Data yang kacau, seperti data yang hilang atau tidak lengkap, dapat merugikan keberlanjutan analisis data. Mampu membersihkan dan merapikan data yang kacau memerlukan keahlian yang mendalam dalam pengolahan data.
 
@@ -78,22 +51,6 @@ Dalam konteks analisis data, efisiensi adalah segalanya. Struktur tidy data mema
 ### **Eksplorasi Data yang Mendalam**
 
 Eksplorasi data adalah langkah awal menuju wawasan yang berharga. Dengan struktur tidy data, Anda dapat menjelajahi dataset dengan lebih mendalam. Visualisasi data menjadi lebih jelas, memungkinkan identifikasi pola dan tren dengan lebih baik.
-
-## **Langkah-langkah Menerapkan Struktur Tidy Data**
-
-Menerapkan **struktur tidy data** mungkin terdengar seperti tantangan, tetapi langkah-langkah berikut akan membimbing Anda melalui proses tersebut.
-
-**1. Identifikasi Variabel Utama**
-
-Mulailah dengan mengidentifikasi variabel-variabel utama yang akan menjadi fokus analisis. Pastikan setiap variabel memiliki definisi yang jelas dan relevan.
-
-**2. Organisasi Data**
-
-Gunakan perangkat lunak analisis data, seperti R atau Python, untuk mengorganisir data ke dalam bentuk tidy. Fungsi seperti `gather` atau `melt` dapat menjadi teman terbaik Anda dalam proses ini.
-
-**3. Verifikasi Konsistensi Data**
-
-Setelah restrukturisasi, verifikasi konsistensi data untuk memastikan tidak ada informasi yang hilang atau tidak konsisten. Bersihkan data dari nilai-nilai yang tidak valid.
 
 ## **Contoh Studi Kasus: Analisis Keberhasilan Kampanye Pemasaran**
 
@@ -120,6 +77,33 @@ Setelah struktur tidy data:
 | 2023-01-02    | Twitter  | Tampilan | 820   |
 
 Dengan struktur tidy data, analisis kampanye pemasaran menjadi lebih terorganisir dan efisien.
+
+## Contoh Kasus: Analisis Penjualan Tahunan
+
+Mari kita terapkan konsep tidy form pada contoh kasus analisis penjualan tahunan. Data awal mungkin memiliki struktur yang kurang terorganisir, dengan informasi penjualan tersebar di berbagai kolom. Dengan menerapkan tidy form, kita dapat menyusun data menjadi format yang lebih mudah dipahami dan diolah.
+### Sebelum Tidy Form
+
+| Tahun | Kategori A | Kategori B | Kategori C |
+|-------|------------|------------|------------|
+| 2020  | 100        | 150        | 200        |
+| 2021  | 120        | 160        | 210        |
+| 2022  | 130        | 170        | 220        |
+
+### Setelah Tidy Form
+
+| Tahun | Kategori  | Penjualan |
+|-------|-----------|-----------|
+| 2020  | A         | 100       |
+| 2020  | B         | 150       |
+| 2020  | C         | 200       |
+| 2021  | A         | 120       |
+| 2021  | B         | 160       |
+| 2021  | C         | 210       |
+| 2022  | A         | 130       |
+| 2022  | B         | 170       |
+| 2022  | C         | 220       |
+
+Dengan menerapkan tidy form, data penjualan tahunan menjadi lebih terstruktur dan memudahkan untuk dilibatkan dalam analisis lebih lanjut.
 
 # **3.  Struktur Data Standarisasi dalam Tidy Data**
 
