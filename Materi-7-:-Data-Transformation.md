@@ -105,15 +105,6 @@ Z-Score Transformation berguna ketika kita ingin membandingkan atau menggabungka
 
 Min-Max Normalization, juga dikenal sebagai Feature Scaling, adalah teknik yang digunakan untuk merubah skala nilai dalam suatu fitur sehingga berada dalam rentang yang telah ditentukan, biasanya antara 0 dan 1. Tujuannya adalah untuk menghilangkan perbedaan skala antar variabel, memastikan bahwa setiap variabel memberikan kontribusi seimbang terhadap analisis atau pemodelan yang dilakukan, terutama jika metode atau algoritma yang digunakan sensitif terhadap skala variabel.
 
-Dalam Min-Max Normalization, nilai baru \( x' \) dari setiap observasi dalam suatu fitur dihitung dengan menggunakan rumus berikut:
-
-\[ x' = \frac{{x - \text{{min}}(X)}}{{\text{{max}}(X) - \text{{min}}(X)}} \]
-
-di mana:
-- \( x \) adalah nilai asli.
-- \(\text{{min}}(X)\) adalah nilai minimum dalam dataset.
-- \(\text{{max}}(X)\) adalah nilai maksimum dalam dataset.
-
 Berikut adalah contoh implementasi Min-Max Normalization menggunakan Python dengan sedikit penjelasan:
 
 ```python
@@ -146,10 +137,6 @@ Dengan menggunakan Min-Max Normalization, kita dapat memastikan bahwa data memil
 **Box-Cox Transformation:**
 
 Box-Cox Transformation adalah metode statistik yang digunakan untuk mengubah distribusi data menjadi lebih mendekati distribusi normal. Metode ini mengandalkan parameter λ (lambda) yang dapat memvariasikan transformasi yang diterapkan pada data. Box-Cox Transformation didefinisikan oleh persamaan:
-
-\[ \text{Box-Cox Transformation} = \begin{cases} \frac{(x^\lambda - 1)}{\lambda}, & \text{jika } \lambda \neq 0 \\ \log(x), & \text{jika } \lambda = 0 \end{cases} \]
-
-Parameter λ dicari secara otomatis untuk memaksimalkan normalitas data.
 
 **Implementasi Code:**
 
