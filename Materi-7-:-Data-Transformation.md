@@ -141,34 +141,43 @@ Box-Cox Transformation adalah metode statistik yang digunakan untuk mengubah dis
 **Implementasi Code:**
 
 ```python
+# Box-cox Transformation of non-normal data
+
+# import modules
 import numpy as np
-import matplotlib.pyplot as plt
 from scipy import stats
 
-# Contoh data
-data = [2, 3, 4, 5, 6, 7, 8, 9, 10]
+# plotting modules
+import seaborn as sns
+import matplotlib.pyplot as plt
 
-# Melakukan Box-Cox Transformation
-data_boxcox, lambda_value = stats.boxcox(data)
+# generate non-normal data (exponential)
+original_data = np.random.exponential(size = 1000)
 
-# Menampilkan hasil transformasi
-print("Data setelah Box-Cox Transformation:", data_boxcox)
-print("Parameter Lambda yang dioptimalkan:", lambda_value)
+# transform training data & save lambda value
+fitted_data, fitted_lambda = stats.boxcox(original_data)
 
-# Menampilkan histogram data asli dan setelah transformasi
-plt.figure(figsize=(10, 5))
+# creating axes to draw plots
+fig, ax = plt.subplots(1, 2)
 
-# Histogram data asli
-plt.subplot(1, 2, 1)
-plt.hist(data, bins=10, edgecolor='black', alpha=0.7)
-plt.title("Histogram Data Asli")
+# plotting the original data(non-normal) and 
+# fitted data (normal)
+sns.distplot(original_data, hist = False, kde = True,
+			kde_kws = {'shade': True, 'linewidth': 2}, 
+			label = "Non-Normal", color ="green", ax = ax[0])
 
-# Histogram data setelah Box-Cox Transformation
-plt.subplot(1, 2, 2)
-plt.hist(data_boxcox, bins=10, edgecolor='black', alpha=0.7, color='green')
-plt.title("Histogram Data setelah Box-Cox Transformation")
+sns.distplot(fitted_data, hist = False, kde = True,
+			kde_kws = {'shade': True, 'linewidth': 2}, 
+			label = "Normal", color ="green", ax = ax[1])
 
-plt.show()
+# adding legends to the subplots
+plt.legend(loc = "upper right")
+
+# rescaling the subplots
+fig.set_figheight(5)
+fig.set_figwidth(10)
+
+print(f"Lambda value used for Transformation: {fitted_lambda}")
 ```
 
 **Penjelasan:**
