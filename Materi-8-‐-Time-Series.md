@@ -96,7 +96,7 @@ import pandas as pd
 
 # Contoh data
 data = {
-    'Tanggal': pd.date_range(start='2022-01-01', end='2022-12-31', freq='D'),
+    'Tanggal': pd.date_range(start='2022-01-01', end='2022-01-21', freq='D'),
     'Nilai': [50, 55, 60, 45, 70, 65, 80, 75, 90, 85, 100, 95, 110, 105, 120, 115, 130, 125, 140, 135, 150]
 }
 
@@ -118,7 +118,7 @@ plt.show()
 
  3. Grafik Moving Average:
 ```python
-data['Moving_Avg'] = data['Nilai'].rolling(window=3).mean()
+data['Moving_Avg'] = pd.Series(data['Nilai']).rolling(window=3).mean()
 plt.plot(data['Tanggal'], data['Moving_Avg'], label='Moving Average')
 plt.xlabel('Tanggal')
 plt.ylabel('Nilai')
@@ -147,14 +147,23 @@ plt.show()
  6. Grafik Boxplot:
 ```python
 import seaborn as sns
+import pandas as pd
+import matplotlib.pyplot as plt
 
-# Menambahkan kolom Bulan ke data
-data['Bulan'] = data['Tanggal'].dt.month_name()
+# Contoh data
+data = {
+    'Tanggal': pd.date_range(start='2022-01-01', end='2022-01-07', freq='D'),
+    'Nilai': [50, 55, 60, 45, 70, 65, 80],
+}
+data['Tanggal'] = pd.to_datetime(data['Tanggal'])
+data['Hari'] = data['Tanggal'].dayofweek
 
-sns.boxplot(x=data['Bulan'], y=data['Nilai'])
-plt.xlabel('Bulan')
+sns.boxplot(x=data['Hari'], y=data['Nilai'])
+
+sns.boxplot(x=data['Hari'], y=data['Nilai'])
+plt.xlabel('Hari dalam Seminggu')
 plt.ylabel('Nilai')
-plt.title('Boxplot Data Deret Waktu per Bulan')
+plt.title('Boxplot Data Deret Waktu per Hari dalam Seminggu')
 plt.show()
 ```
 
@@ -176,8 +185,12 @@ import matplotlib.pyplot as plt
 
 # Membuat contoh data
 data = {
-    'Tanggal': pd.date_range(start='2022-01-01', end='2023-12-31', freq='M'),
-    'Penjualan': [100, 120, 80, 110, 130, 90, 105, 115, 75, 95, 85, 120, 110, 130, 100, 115, 120, 80, 90, 105, 110, 130, 95, 105, 115, 80, 100, 120, 110, 130, 85, 95, 120, 100, 110, 130, 75, 85, 105, 120, 90, 100, 110, 130]
+    'Tanggal': pd.date_range(start='2020-01-01', end='2023-12-31', freq='M'),
+    'Penjualan': [100, 120, 80, 110, 130, 90, 105, 115, 75, 95,
+                  85, 120, 110, 130, 100, 115, 120, 80, 90, 105,
+                  110, 130, 95, 105, 115, 80, 100, 120, 110, 130,
+                  85, 95, 120, 100, 110, 130, 75, 85, 105, 120,
+                  90, 100, 110, 130,105, 115, 80, 100]
 }
 
 df = pd.DataFrame(data)
@@ -219,21 +232,28 @@ import matplotlib.pyplot as plt
 
 # Membuat contoh data
 data = {
-    'Tanggal': pd.date_range(start='2022-01-01', end='2022-12-31', freq='M'),
-    'Penjualan': [100, 120, 80, 110, 130, 90, 105, 115, 75, 95, 85, 120]
+    'Tanggal': pd.date_range(start='2020-01-01', end='2023-12-31', freq='M'),
+    'Penjualan': [100, 120, 80, 110, 130, 90, 105, 115, 75, 95,
+                  85, 120, 110, 130, 100, 115, 120, 80, 90, 105,
+                  110, 130, 95, 105, 115, 80, 100, 120, 110, 130,
+                  85, 95, 120, 100, 110, 130, 75, 85, 105, 120,
+                  90, 100, 110, 130,105, 115, 80, 100]
 }
 
 df = pd.DataFrame(data)
+# Mengatur kolom 'Tanggal' sebagai indeks
+df.set_index('Tanggal', inplace=True)
 
-# Meresample data menjadi harian dengan interpolasi
-df_resampled = df.resample('D', on='Tanggal').interpolate(method='linear')
+# Resample menjadi data harian dan menggunakan interpolasi
+df_daily = df.resample('D').interpolate()
 
-# Visualisasi
-plt.plot(df_resampled['Tanggal'], df_resampled['Penjualan'], label='Resampled')
-plt.scatter(df['Tanggal'], df['Penjualan'], color='red', label='Original')
+# Plot hasilnya
+plt.figure(figsize=(10, 6))
+plt.plot(df.index, df['Penjualan'], marker='o', label='Monthly Data')
+plt.plot(df_daily.index, df_daily['Penjualan'], label='Daily Interpolated Data', linestyle='--')
 plt.xlabel('Tanggal')
 plt.ylabel('Penjualan')
-plt.title('Resampling Data Penjualan Bulanan Menjadi Harian')
+plt.title('Resampling Data Penjualan Menjadi Harian dengan Interpolasi')
 plt.legend()
 plt.show()
 ```
