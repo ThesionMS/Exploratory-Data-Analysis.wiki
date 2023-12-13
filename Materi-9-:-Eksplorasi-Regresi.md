@@ -280,19 +280,25 @@ Untuk mendeteksi multikolinearitas, kita dapat menggunakan beberapa metode, sala
 
 ```python
 import pandas as pd
+import numpy as np
 from statsmodels.stats.outliers_influence import variance_inflation_factor
 from statsmodels.tools.tools import add_constant
 
-# Misalkan df adalah DataFrame yang berisi data kita
-# df = pd.read_csv('data.csv') # Contoh membaca data dari CSV
+# Membuat DataFrame
+X = np.random.rand(100, 2)
+y = X @ np.array([1.5, -3.2]) + np.random.randn(100)
+df = pd.DataFrame(data=np.column_stack((X, y)), columns=['Feature1', 'Feature2', 'Target'])
 
 # Menambahkan konstanta untuk intercept
-X = add_constant(df)
+X = add_constant(X)
+
+# Mengubah X menjadi DataFrame
+X_df = pd.DataFrame(X, columns=['const', 'Feature1', 'Feature2'])
 
 # Menghitung VIF untuk setiap variabel independen
 vif_data = pd.DataFrame()
-vif_data["feature"] = X.columns
-vif_data["VIF"] = [variance_inflation_factor(X.values, i) for i in range(X.shape)]
+vif_data["feature"] = X_df.columns
+vif_data["VIF"] = [variance_inflation_factor(X_df.values, i) for i in range(X_df.shape[1])]
 
 print(vif_data)
 ```
