@@ -225,7 +225,22 @@ from statsmodels.stats.diagnostic import het_breuschpagan
 # Melakukan uji Breusch-Pagan
 bp_test = het_breuschpagan(residu, model.model.exog)
 labels = ['Lagrange multiplier statistic', 'p-value', 'f-value', 'f p-value']
+
+# Menampilkan hasil uji Breusch-Pagan
+print("Hasil Uji Breusch-Pagan:")
 print(dict(zip(labels, bp_test)))
+
+# Menentukan tingkat signifikansi
+alpha = 0.05
+
+# Menentukan keputusan berdasarkan p-value
+p_value = bp_test[1]
+
+# Menampilkan kesimpulan
+if p_value < alpha:
+    print(f"\nKesimpulan: Tolak hipotesis nol. Terdapat bukti cukup untuk heteroskedastisitas.")
+else:
+    print(f"\nKesimpulan: Terima hipotesis nol. Tidak terdapat bukti cukup untuk heteroskedastisitas.")
 ```
 
 #### Linearitas Hubungan
